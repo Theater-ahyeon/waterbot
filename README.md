@@ -7,6 +7,36 @@
 > **当前状态：真实 QQ 与真实模型已接通，仍在验收期。**
 > 已用专用小号 QQ 3559394058 + SnowLuma 验证私聊、群聊和本地 OpenAI 兼容端点；完整验收（7 次计数、跨群隔离、提示注入、重启和长期运行）尚未完成。详见[开发进度](#开发进度)。
 
+<!-- theater-ahyeon-readme-refresh: 2026-12-19 -->
+
+## At a glance
+
+Waterbot：QQ 群长期成员与个人 Agent（Pi Durable）
+
+| | |
+| --- | --- |
+| Primary technology | JavaScript / TypeScript |
+| Default branch | `main` |
+| Local start | `npm install && npm run dev` |
+
+### Repository map
+
+```text
+AGENTS.md
+apps/
+BLUEPRINT.md
+CODEX_DEVELOPMENT_GUIDE.md
+deploy/
+design/
+DEVELOPMENT_ROADMAP.md
+eslint.config.js
+```
+
+### Documentation
+
+Continue with [LICENSE](LICENSE).
+
+---
 ## 为什么做这个
 
 普通群聊机器人大多记不住事，或者把所有内容混在一起。Waterbot 想解决的是这几件事：
